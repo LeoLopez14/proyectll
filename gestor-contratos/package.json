@@ -1,0 +1,43 @@
+{
+  "name": "gestor-contratos-sucoope",
+  "version": "1.0.0",
+  "description": "Gestor de Contratos — SUCOOPE R.L. / Cooperativa Integral de Ahorro y Crédito Superación Guatemala R.L.",
+  "main": "main.js",
+  "author": "ActiveSIF",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start":   "electron .",
+    "build":   "electron-builder --win --x64",
+    "build32": "electron-builder --win --ia32"
+  },
+  "devDependencies": {
+    "electron":         "^29.4.6",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId":       "com.activesif.sucoope.gestor-contratos",
+    "productName": "Gestor de Contratos SUCOOPE",
+    "copyright":   "© 2026 ActiveSIF — SUCOOPE R.L.",
+    "asar": false,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!node_modules/.cache/**",
+      "!dist/**",
+      "!*.bat",
+      "!*.md"
+    ],
+    "win": {
+      "target": [
+        { "target": "zip",  "arch": ["x64"] },
+        { "target": "dir",  "arch": ["x64"] }
+      ],
+      "icon":            "logo-sucoope-256.png",
+      "signAndEditExecutable": false,
+      "sign":            null
+    }
+  }
+}

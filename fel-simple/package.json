@@ -1,0 +1,24 @@
+{
+  "name": "fel-simple",
+  "version": "0.1.0",
+  "description": "Bot de WhatsApp que emite facturas electrónicas FEL (SAT Guatemala) usando Claude",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning src/index.js",
+    "simular": "node --no-warnings=ExperimentalWarning scripts/simular.js",
+    "test": "node --no-warnings=ExperimentalWarning --test test/*.test.js"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.10.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pdfkit": "^0.20.2",
+    "qrcode": "^1.5.4",
+    "xmlbuilder2": "^4.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}
